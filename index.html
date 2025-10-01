@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="ie=edge" http-equiv="X-UA-Compatible"/>
+<title>FlappyBird</title>
+<link href="style.css" rel="stylesheet"/>
+<script src="../js/telegram-web-app__66f041e1.js"></script>
+<script src="game.js" type="module"></script>
+</head>
+<body>
+<div class="progress" id="progress">
+<div class="spinner"></div>
+</div>
+<div class="error-content" id="error-content" style="display: none;">
+<canvas id="error-background-stars"></canvas>
+<div class="error-box">
+<p class="error-message" id="error-message">Произошла ошибка. Попробуйте снова.</p>
+<button class="reload-button" id="reload-button" onclick="location.reload()">Перезагрузить</button>
+</div>
+</div>
+<div class="content" id="main-content" style="display: none;">
+<canvas id="content-background-stars"></canvas>
+<div class="status-bar">
+<div class="status-item" id="coefficient-menu-item">
+<span class="text" id="coefficient-text">1.0 X</span>
+<img class="plus-icon" src="img/plus-svgrepo-com.svg"/>
+</div>
+<div class="status-item" id="usdt-menu-item">
+<span class="text" id="usdt-text">0.00</span>
+<img class="usdt-icon" height="24px" src="img/reward/usdt-svgrepo-com.svg" width="24px"/>
+</div>
+<div class="status-item" id="casino-menu-item">
+<span class="text" id="casino-text">0</span>
+<img class="casino-icon" height="24px" src="img/tg-star.svg" width="24px"/>
+</div>
+</div>
+<canvas height="500" id="canvas" width="400"></canvas>
+</div>
+
+<div class="bottom-nav">
+<div class="nav-item" data-url="index.html" id="play-nav-item">
+<img alt="Play" class="nav-icon" src="img/nav/play_selected.svg">
+<span id="play_nav_item">Play</span>
+</img></div>
+<div class="nav-item" data-url="earn.html" id="earn-nav-item">
+<img alt="Earn" class="nav-icon" src="img/nav/earn.svg">
+<span id="tasks_nav_item">Tasks</span>
+</img></div>
+<div class="nav-item" data-url="leaders.html" id="leader-nav-item">
+<img alt="Leaders" class="nav-icon" src="img/nav/leaders.svg">
+<span id="leaders_nav_item">Leaders</span>
+</img></div>
+<div class="nav-item" data-url="casino.html" id="casino-nav-item">
+<img alt="Casino" class="nav-icon" src="img/nav/star.svg"/>
+<span id="casino_nav_item">Stars Battle</span>
+</div>
+<div class="nav-item" data-url="withdraw.html" id="withdraw-nav-item">
+<img alt="Withdraw" class="nav-icon" src="img/nav/withdraw.svg"/>
+<span id="cash_out_nav_item">Cash out</span>
+</div>
+</div>
+</body>
+</html>
